@@ -25,3 +25,4 @@ For even as He loves the arrow that flies,
 so He loves also the bow that is stable.
 
 ![Kahlil Gibran](http://www.katsandogz.com/images/gibran/marianna375.jpg)
+Marianna, Kahlil's Sister. Painting by Kahlil Gibran
